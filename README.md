@@ -1,6 +1,6 @@
 # ArchiveKit
 
-ArchiveKit lists and extracts individual members of ZIP, 7z, RAR4 and RAR5 disclosure bundles. It uses the macOS system libarchive and requires Swift 6.1 and macOS 14 or later. Add `.package(path: "../ArchiveKit")` and the `ArchiveKit` product to a local SwiftPM consumer.
+ArchiveKit lists and extracts individual members of ZIP, 7z, RAR4 and RAR5 disclosure bundles. It uses the macOS system libarchive and requires Swift 6.1 and macOS 14 or later. Add `.package(url: "https://github.com/mtbalen/ArchiveKit", exact: "0.1.0")` and the `ArchiveKit` product to a SwiftPM consumer.
 
 ## Indexing an archive
 
@@ -43,3 +43,7 @@ Each selected member is streamed to a private directory under the provided `temp
 ## Tests
 
 Run `swift test`. The fixtures contain original sample text in Deflate ZIP, 7z, and stored RAR4 and RAR5 layouts. The RAR fixtures were built using the published format specifications. [RAR4 technical note](https://github.com/php/pecl-file_formats-rar/blob/master/technote.txt) · [RAR5 technical note](https://www.rarlab.com/technote.htm)
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
